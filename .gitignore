@@ -1,0 +1,10 @@
+\# Pastas e arquivos temporarios de compilacao (Arduino IDE e PlatformIO)
+build/
+output/
+.pio/
+*.elf
+*.hex
+# Configuracoes de editores de codigo
+.vscode/
+.DS_Store
+Thumbs.db
