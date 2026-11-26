@@ -4,7 +4,7 @@ Este repositório contém a documentação, firmware e estrutura do **Sistema ES
 
 ---
 
-## 🚀 Funcionalidades Principais
+## Funcionalidades Principais
 
 - **Comunicação RFID via UART**: Leitura contínua em `Serial2` (pinos RXD2=16, TXD2=17) a 9600 bps com validação de checksum XOR de quadros de 13 bytes.
 - **Ponto de Acesso Wi-Fi Dedicado (SoftAP)**: Rede Wi-Fi própria (`GA_Bastão`) para conexão direta do celular/tablet no curral.
@@ -17,7 +17,7 @@ Este repositório contém a documentação, firmware e estrutura do **Sistema ES
 
 ---
 
-## 🛠️ Arquitetura de Hardware e Conexões
+## Arquitetura de Hardware e Conexões
 
 ### Especificações do Microcontrolador
 - **Placa**: ESP32
@@ -33,7 +33,7 @@ Este repositório contém a documentação, firmware e estrutura do **Sistema ES
 
 ---
 
-## 📶 Configurações da Rede Wi-Fi
+## Configurações da Rede Wi-Fi
 
 - **Modo**: SoftAP (Access Point)
 - **SSID**: `GA_Bastão`
@@ -42,7 +42,7 @@ Este repositório contém a documentação, firmware e estrutura do **Sistema ES
 
 ---
 
-## 📦 Estrutura de Dados (C++ Structs)
+## Estrutura de Dados (C++ Structs)
 
 ### Cadastro do Animal (`BovinoCompacto` - 112 Bytes)
 ```cpp
@@ -65,7 +65,7 @@ struct __attribute__ ((packed)) Pesagem {
 
 ---
 
-## 📡 Protocolo de Leitura RFID (Serial2)
+## Protocolo de Leitura RFID (Serial2)
 
 O leitor de bastão envia frames seriais de 13 bytes com a seguinte estrutura:
 
@@ -78,7 +78,7 @@ A ID nacional do animal é extraída a partir dos bytes 6 a 10 (convertida para 
 
 ---
 
-## 🌐 Endpoints e APIs da Aplicação
+## Endpoints e APIs da Aplicação
 
 | Método | Rota | Descrição |
 | :--- | :--- | :--- |
@@ -92,7 +92,7 @@ A ID nacional do animal é extraída a partir dos bytes 6 a 10 (convertida para 
 
 ---
 
-## 📂 Arquivos do Pacote de Release (Firmware & Build)
+## Arquivos do Pacote de Release (Firmware & Build)
 
 O pacote de lançamento contém os seguintes arquivos compilados no ambiente de desenvolvimento:
 
@@ -109,6 +109,6 @@ O pacote de lançamento contém os seguintes arquivos compilados no ambiente de 
 
 ---
 
-## 📄 Licença e Suporte
+## Licença e Suporte
 
-Desenvolvido para o ecossistema **GA Agro**. Todos os direitos reservados.
+Desenvolvido para o ecossistema **DIMAS KASTIBERGUE  k45t1b@gmail.com**. Todos os direitos reservados.
